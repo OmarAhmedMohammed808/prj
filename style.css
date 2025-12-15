@@ -1,0 +1,600 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+
+
+.header {
+  background-image: url("https://motaheresa.github.io/template1/images%20(1)/images/background/background1.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 40px;
+
+}
+
+.navbar h1{
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 30px;
+  color: white;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+  padding-left: 140px;
+  padding-top: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  flex-wrap: wrap;
+}
+
+.navbar .links {
+  display: flex;
+  gap: 20px;
+}
+
+
+.navbar .links p{
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  font-size: 15px;
+  text-align: right;
+}
+
+.navbar .links p:hover{
+  transition: 0.5s;
+  color: rgb(212, 212, 212);
+  border-bottom: #808eff ridge 1px;
+  cursor: pointer;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+  padding-bottom: 200px;
+}
+
+.text h1{
+  font-family: 'Anton', sans-serif;
+  color: white;
+  font-size: 50px;
+}
+
+.text p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 16px;
+  color: white;
+  
+}
+
+.btns {
+  padding-top: 30px;
+  display: flex;
+  gap: 10px;
+}
+
+.btns .btn1 {
+  background-color: white;
+  border: white ridge 1px;
+  border-radius: 3px;
+  width: 100px;
+  height: 40px;
+}
+
+.btns .btn2 {
+  background-color: rgb(43, 160, 228);
+  border: rgb(43, 160, 228) ridge 1px;
+  color: white;
+  border-radius: 3px;
+  width: 100px;
+  height: 40px;
+}
+
+.btns .btn1:hover {
+  transition: 0.3s;
+  background-color: rgb(177, 177, 177);
+  cursor: pointer;
+}
+
+.btns .btn2:hover {
+  transition: 0.3s;
+  background-color: #3d54ff;
+  opacity: 0.7;
+  cursor: pointer;
+}
+
+.welcome {
+  background-color: white;
+}
+
+.welcometext {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.welcometext h1{
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  color: black;
+  font-weight: 100;
+}
+
+.welcometext h1 span{
+  border-bottom: #3d54ff ridge 3px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.welcome .cards .card1,.welcome .cards .card2,.welcome .cards .card3 {
+  text-align: center;
+  margin-top: 40px;
+  border: rgb(218, 218, 218) 1px ridge;
+  border-radius: 3px;
+  height: 250px;
+  width: 300px;
+  overflow: hidden;
+  position: relative;
+  background-color: transparent;
+}
+
+.welcome .cards .card1 i,.welcome .cards .card2 i,.welcome .cards .card3 i {
+  color: #6195FF;
+  font-size: 50px;
+  padding-top: 50px;
+  position: relative;
+  z-index: 50;
+}
+
+.welcome .cards .card1 h2,.welcome .cards .card2 h2,.welcome .cards .card3 h2 {
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  z-index: 50;
+  position: relative;
+}
+
+.welcome .cards .card1 p,.welcome .cards .card2 p,.welcome .cards .card3 p{
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  color: rgb(194, 194, 194);
+  font-size: 10px;
+  z-index: 50;
+  position: relative;
+}
+
+.welcome .cards .card1 a,.card2 a,.card3 a {
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: #6195FF;
+  text-decoration: none;
+  font-weight: 100;
+  z-index: 50;
+  position: relative;
+}
+
+.welcome .cards .card1 .overlay,.welcome .cards .card2 .overlay,.welcome .cards .card3 .overlay {
+  position: absolute;
+  top: 0;
+  left: -100%; 
+  width: 100%;
+  height: 100%;
+  background-color:rgb(51, 51, 51);
+  transition: 0.4s ; 
+  z-index: 10;
+}
+
+.welcome .cards .card1:hover,.welcome .cards .card2:hover ,.welcome .cards .card3:hover {
+  h2 {
+    color: white;
+  }
+}
+
+.welcome .cards .card1:hover .overlay,.welcome .cards .card2:hover .overlay,.welcome .cards .card3:hover .overlay{
+  left: 0;
+}
+
+.works {
+  border-top: 1px gray solid;
+  background-color: rgb(240, 240, 240);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.works span{
+  border-bottom: #3d54ff ridge 3px;
+}
+
+.works h1{
+  text-align: center;
+}
+
+
+.works .row1 img,.row2 img{
+  width: 300px;
+  height: 300px;
+}
+
+.offers {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  flex-direction: column;
+}
+
+.offers .cards{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+
+.offers .card{
+  padding: 50px;
+}
+
+.offers .sec1,.offers .sec2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-direction: column;
+}
+
+.offers .card{
+  border: rgb(184, 184, 184) 1px solid;
+}
+
+.offers .cards p{
+  font-size: small;
+  color: rgb(194, 194, 194);
+  width: 70%;
+  margin: auto;
+}
+
+.why {
+  display: flex;
+  justify-content: center;
+  align-items: left;
+  flex-direction: center;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+}
+
+.why h1{
+  text-align: left;
+}
+
+.why p{
+  color: rgb(194, 194, 194);
+  font-size: small;
+  text-align: left;
+}
+
+.why .checks i{
+  color: rgb(69, 209, 64);
+}
+
+.why .checks .check{
+  flex-direction: center;
+}
+
+.pricing {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+}
+
+.pricing .prices{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 160px;
+  z-index: 50;
+}
+
+.pricing .price:hover{
+  color: rgb(255, 255, 255);
+}
+
+.pricing .price {
+  border: #cecece 1px solid;
+  padding-right: 80px;
+  padding-left: 80px;
+  position: relative;
+  z-index: 50;
+}
+
+.pricing .price .circle{
+  margin-left: 30px;
+  width: 100px;
+  height: 100px;
+  border-radius: 100%;
+  border-color: #6f6fff;
+  border-width: 1px;
+  border-style: solid;
+  z-index: 50;
+  position: relative;
+}
+
+.pricing p{
+  color: #cecece;
+  font-weight: 200;
+  z-index: 50;
+  position: relative;
+}
+
+.pricing button {
+  background-color: rgb(43, 160, 228);
+  border: rgb(43, 160, 228) ridge 1px;
+  color: rgb(0, 0, 0);
+  border-radius: 3px;
+  width: 100px;
+  height: 40px;
+  cursor: pointer; 
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  z-index: 50;
+  position: relative;
+}
+
+.pricing button:hover{
+  background-color: #3d54ff;
+  transition: 0.3s;
+}
+
+.price .overlay {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 0;
+  top: 0;
+  background-color:rgba(51, 51, 51, 0.651);
+  z-index: 10;
+}
+
+.price:hover .overlay{
+  height: 100%;
+  transition: 0.4s;
+}
+
+
+.ourteam {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ourteam h1{
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+}
+
+.ourteam h1 span{
+  border-bottom: #3d54ff ridge 3px;
+}
+
+.ourteam .imgs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  position: relative;
+}
+
+.ourteam .imgs .card1,.ourteam .imgs .card2,.ourteam .imgs .card3 {
+  width: 400px;
+  height: 350px;
+  text-align: center;
+  background-color: rgb(245, 245, 245);
+}
+
+.ourteam .imgs img{
+  padding-top: 30px;
+  height: 200px;
+  width: 200px;
+}
+
+.ourteam .imgs h2{
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+}
+
+.ourteam .imgs p{
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  color: rgb(194, 194, 194);
+  font-size: 10px;
+}
+
+
+
+
+
+.news {
+  border-top: 1px gray solid;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: rgb(240, 240, 240);
+}
+
+
+
+.news span{
+  border-bottom: #3d54ff ridge 3px; 
+}
+
+.news h1{
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+}
+
+.news .card {
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  background-color: white;
+  width: 390px;
+  height: 440px;
+  border: rgb(218, 218, 218) 1px ridge;
+  border-radius: 4px;
+  text-align: left;
+}
+
+.news .card h2{
+  padding-left: 20px;
+}
+
+.news .cards img{
+  width: 390px;
+  height: 190px;
+}
+
+.news .card i{
+  color: #6195FF;
+  padding-left: 20px;
+} 
+
+.news .card p{
+  font-size: 10px;
+  color: rgb(190, 190, 190);
+  padding-left: 20px;
+}
+
+.icons{
+  display: flex;
+  gap: 30px;
+  padding-left: 20px;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+
+.news .card a{
+  text-decoration: none;
+  padding-left: 20px;
+}
+
+.intouch {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.intouch h1{
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+
+}
+
+.intouch span{
+  border-bottom: #3d54ff ridge 3px;  
+}
+
+.intouch .contacts{
+  display: flex;
+  gap: 200px;
+  text-align: center;
+}
+
+.intouch .contacts i{
+  color: #6195FF;
+  font-size: 30px;
+}
+
+.intouch .contacts p{
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-weight: 500;
+}
+
+.intouch .contacts h4{
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  color: rgb(175, 175, 175);
+  font-size: 13px;
+}
+
+.intouch .input input{
+  background-color: rgb(238, 238, 238);
+  border: 0px;
+  height: 30px;
+}
+
+.intouch .inputs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.intouch .inputs2 {
+  width: 100%;
+  height: 40px;
+  display: block;
+}
+
+.intouch .submit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color:  #6f6fff;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: rgb(44, 44, 44);
+}
+
+.footer h1{
+  color: white;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+
+}
+
+.footer .social-icons a{
+  background-color: rgb(112, 112, 245);
+  border-radius: 3px;
+  color: white;
+  font-size: xx-large;
+}
+
+.footer p{
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  color: rgb(202, 202, 202);
+  font-size: smaller;
+}
+
+.footer a{
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  color: rgb(61, 152, 236);
+  font-size: smaller;
+  text-shadow: #6195FF 5px 5px 5px;
+  text-decoration: none;
+}
